@@ -79,29 +79,65 @@ Exposed by `require('lwm2m-bs-server')`
 <br />
 ********************************************
 ### bsServer.start([callback])
+Start the bsServer.  
 
+**Arguments:**  
 
+1. `callback` (_Function_): `function (err) { }`. Get called after starting procedure is done.  
+
+**Returns:**  
+
+* (none)
+
+**Examples:** 
+
+```js
+bsServer.start(function (err) {
+    console.log('server is started.');
+});
+```
 
 <a name="API_stop"></a>
 <br />
 ********************************************
 ### bsServer.stop([callback])
+Stop the bsServer.
 
+**Arguments:**  
 
+1. `callback` (_Function_): `function (err) { }`. Get called after stopping procedure is done.  
 
-<a name="API_find"></a>
-<br />
-********************************************
-### bsServer.find([clientName])
+**Returns:**  
 
+* (none)
 
+**Examples:** 
+
+```js
+bsServer.stop(function (err) {
+    console.log('server stopped.');
+});
+```
 
 <a name="API_list"></a>
 <br />
 ********************************************
 ### bsServer.list([clientNames])
+list client configurations on bsServer.  
 
+**Arguments:**  
 
+1. `clientNames` (_Array_): 
+
+**Returns:**  
+
+* (_Object_): client configurations. 
+
+**Examples:** 
+
+```js
+
+```
 
 <a name="API_configure"></a>
 <br />
@@ -109,6 +145,20 @@ Exposed by `require('lwm2m-bs-server')`
 ### bsServer.configure(config[, callback])
 
 
+**Arguments:**  
+
+1. `config` (_Object_):
+2. `callback` (_Function_): `function (err) { }`. Get called after stopping procedure is done.  
+
+**Returns:**  
+
+* (none)
+
+**Examples:** 
+
+```js
+
+```
 
 <a name="API_remove"></a>
 <br />
@@ -116,4 +166,19 @@ Exposed by `require('lwm2m-bs-server')`
 ### bsServer.remove([clientName[, configId[, callback]]])
 
 
+**Arguments:**  
+
+1. `clientName` (_String_):
+2. `configId` (_Number_):
+3. `callback` (_Function_): `function (err) { }`. Get called after stopping procedure is done.  
+
+**Returns:**  
+
+* (none)
+
+**Examples:** 
+
+```js
+
+```
 
