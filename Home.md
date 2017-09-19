@@ -70,7 +70,7 @@ bsServer.start(function (err) {
 ********************************************
 ## 5. Bootstrap Server Class
 
-Exposed by `require('coap-shepherd')`
+Exposed by `require('lwm2m-bs-server')`
 
 * This class brings you a LWM2M Bootstrap Server. This document uses `bsServer` to denote the instance of this class. 
 
