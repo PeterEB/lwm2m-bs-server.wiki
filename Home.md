@@ -45,6 +45,7 @@
 ********************************************
 ## 4. Usage
 
+This example shows how to start a bootstrap server and set a client bootstrap configuration after the server is ready:
 
 ```js
 var bsServer = require('lwm2m-bs-server');
