@@ -4,7 +4,7 @@
 [**Features**](#Features)  
 [**Installation**](#Installation)  
 [**Usage**](#Usage)  
-[**bsServer Class**](#bsServerClass)
+[**BsServer Class**](#BsServerClass)
 * APIs
     * [bsServer.start()](#API_start)
     * [bsServer.stop()](#API_stop)
