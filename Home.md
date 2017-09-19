@@ -23,6 +23,7 @@
 
 * **Server**: LWM2M Server (server running with [coap-shepherd](https://github.com/PeterEB/coap-shepherd))  
 * **Client** or **Client Device**: LWM2M Client (machine running with [coap-node](https://github.com/PeterEB/coap-node))  
+* **bsServer**: instance of BootstrapServer Class  
 * **cnode**: instance of CoapNode Class  
 
 <a name="Features"></a>
