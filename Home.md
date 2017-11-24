@@ -181,4 +181,18 @@ list client configurations on bsServer.
 ```js
 
 ```
+<a name="EVT_bootstrapped"></a>
+<br />
+********************************************
+### Event: 'bootstrapped'
+`function (clientName) { }`
+Fired when a client successfully bootstraps.  
+
+<a name="EVT_error "></a>
+<br />
+********************************************
+### Event: 'error '
+`function (err) { }`
+Fired when there is an error occurred.  
+
 
