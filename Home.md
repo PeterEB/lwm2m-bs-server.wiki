@@ -188,10 +188,10 @@ list client configurations on bsServer.
 `function (clientName) { }`
 Fired when a client successfully bootstraps.  
 
-<a name="EVT_error "></a>
+<a name="EVT_error"></a>
 <br />
 ********************************************
-### Event: 'error '
+### Event: 'error'
 `function (err) { }`
 Fired when there is an error occurred.  
 
