@@ -136,19 +136,20 @@ list client configurations on bsServer.
 **Examples:** 
 
 ```js
-
+bsServer.list();
 ```
 
 <a name="API_configure"></a>
 <br />
 ********************************************
-### bsServer.configure(config[, callback])
+### bsServer.configure(clientName, config[, callback])
 
 
 **Arguments:**  
 
-1. `config` (_Object_):
-2. `callback` (_Function_): `function (err) { }`. Get called after stopping procedure is done.  
+1. `clientName` (_String_):
+2. `config` (_Object_):
+3. `callback` (_Function_): `function (err) { }`. Get called after stopping procedure is done.  
 
 **Returns:**  
 
@@ -157,7 +158,9 @@ list client configurations on bsServer.
 **Examples:** 
 
 ```js
-
+bsServer.configure('node1', { serverURI: '' }, function (err, data) {
+    console.log(data + ' add a new config');
+});
 ```
 
 <a name="API_remove"></a>
@@ -179,7 +182,9 @@ list client configurations on bsServer.
 **Examples:** 
 
 ```js
-
+bsServer.remove('node1', function (err, data) {
+    console.log('remove all configs of node1');
+});
 ```
 <a name="EVT_bootstrapped"></a>
 <br />
