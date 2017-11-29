@@ -147,7 +147,28 @@ bsServer.list();
 **Arguments:**  
 
 1. `clientName` (_String_): Client name.
-2. `config` (_Object_):
+2. `config` (_Object_): Information about a cliect config.
+
+| Property              | Type    | Description                                             |
+|-----------------------|---------|---------------------------------------------------------|
+| 'serverURI'           | String  |               |
+| 'securityMode'        | Number  |               |
+| 'pubKeyId'            | Opaque  |               |
+| 'serverPubKeyId'      | Opaque  |               |
+| 'secretKey'           | Opaque  |               |
+| 'smsSecurityMode'     | Number  |               |
+| 'smsBindingKeyParam'  | Opaque  |               |
+| 'smsBindingSecretKey' | Opaque  |               |
+| 'lwm2mServerSmsNum'   | Number  |               |
+| 'shortServerId'       | Number  |               |
+| 'clientHoldOffTime'   | Number  |               |
+| 'lifetime'            | Number  |               |
+| 'defaultMinPeriod'    | Number  |               |
+| 'defaultMaxPeriod'    | Number  |               |
+| 'disableTimeout'      | Number  |               |
+| 'notificationStoring' | Boolean |               |
+| 'binding'             | String  |               |
+
 3. `callback` (_Function_): `function (err) { }`. Get called after stopping procedure is done.  
 
 **Returns:**  
