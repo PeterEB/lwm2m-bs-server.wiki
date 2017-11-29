@@ -55,13 +55,13 @@ bsServer.on('ready', function () {
 	console.log('Bootstrap server is ready.');
 
     bsServer.configure('lwm2m-client-test', { 
-        serverURI: 'coap://leshan.eclipse.org:5683'
+        serverURI: 'coap://leshan.eclipse.org:5683',
         lifetime: 600
     }, function (err, data) {
         if (err)
             console.log(err);
         else 
-            console.log(data + ' configure successfully');
+            console.log(data + ' add a new config');
     });
 });
 
@@ -192,7 +192,10 @@ var config = {
 };
 
 bsServer.configure('node1', config, function (err, data) {
-    console.log(data + ' add a new config');
+    if (err)
+        console.log(err);
+    else 
+        console.log(data + ' add a new config');
 });
 ```
 
