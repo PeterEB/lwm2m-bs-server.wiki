@@ -193,23 +193,21 @@ bsServer.list('node1');
 
 | Property              | Type    | Description                                             |
 |-----------------------|---------|---------------------------------------------------------|
-| 'serverURI'           | String  |               |
-| 'securityMode'        | Number  |               |
-| 'pubKeyId'            | Opaque  |               |
-| 'serverPubKeyId'      | Opaque  |               |
-| 'secretKey'           | Opaque  |               |
-| 'smsSecurityMode'     | Number  |               |
-| 'smsBindingKeyParam'  | Opaque  |               |
-| 'smsBindingSecretKey' | Opaque  |               |
-| 'lwm2mServerSmsNum'   | Number  |               |
-| 'shortServerId'       | Number  |               |
-| 'clientHoldOffTime'   | Number  |               |
-| 'lifetime'            | Number  |               |
-| 'defaultMinPeriod'    | Number  |               |
-| 'defaultMaxPeriod'    | Number  |               |
-| 'disableTimeout'      | Number  |               |
-| 'notificationStoring' | Boolean |               |
-| 'binding'             | String  |               |
+| 'serverURI'           | String  | Uniquely identifies the LwM2M Server.                   |
+| 'securityMode'        | Number  | Determines which UDP payload security mode is used.     |
+| 'pubKeyId'            | Opaque  | Stores the LwM2M Client’s Certificate, public key or PSK Identity. |
+| 'serverPubKeyId'      | Opaque  | Stores the LwM2M Server’s or LwM2M Bootstrap-Server’s Certificate, public key. |
+| 'secretKey'           | Opaque  | Stores the secret key or private key of the security mode. |
+| 'smsSecurityMode'     | Number  | Determines which SMS security mode is used. |
+| 'smsBindingKeyParam'  | Opaque  | Stores the KIc, KID, SPI and TAR. |
+| 'smsBindingSecretKey' | Opaque  | Stores the values of the key(s) for the SMS binding. |
+| 'lwm2mServerSmsNum'   | Number  | MSISDN used by the LwM2M Client to send messages to the LwM2M Server via the SMS binding. |
+| 'lifetime'            | Number  | Specify the lifetime of the registration in seconds. |
+| 'defaultMinPeriod'    | Number  | The default value the LwM2M Client should use for the Minimum Period of an Observation in the absence of this parameter being included in an Observation. |
+| 'defaultMaxPeriod'    | Number  | The default value the LwM2M Client should use for the Maximum Period of an Observation in the absence of this parameter being included in an Observation. |
+| 'disableTimeout'      | Number  | A period to disable the Server. |
+| 'notificationStoring' | Boolean | If true, the LwM2M Client stores “Notify” operations to the LwM2M Server while the LwM2M Server account is disabled or the LwM2M Client is offline. After the LwM2M Server account is enabled or the LwM2M Client is online, the LwM2M Client reports the stored “Notify” operations to the Server. If false, the LwM2M Client discards all the “Notify” operations or temporarily disables the Observe function while the LwM2M Server is disabled or the LwM2M Client is offline. The default value is true. |
+| 'binding'             | String  | This Resource defines the transport binding configured for the LwM2M Client. |
 
 3. `callback` (_Function_): `function (err) { }`. Get called after stopping procedure is done.  
 
