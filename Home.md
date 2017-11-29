@@ -54,8 +54,7 @@ var bsServer = require('lwm2m-bs-server');
 bsServer.on('ready', function () {
 	console.log('Bootstrap server is ready.');
 
-    bsServer.configure({ 
-        clientName: 'lwm2m-client-test', 
+    bsServer.configure('lwm2m-client-test', { 
         serverURI: 'coap://leshan.eclipse.org:5683'
     });
 });
