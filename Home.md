@@ -120,7 +120,7 @@ Stop the bsServer.
 
 ```js
 bsServer.stop(function (err) {
-    console.log('server stopped.');
+    console.log('server is stopped.');
 });
 ```
 
