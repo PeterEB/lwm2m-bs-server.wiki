@@ -132,7 +132,7 @@ list client configurations on bsServer.
 
 **Arguments:**  
 
-1. `clientNames` ( _String_ | _Array_): A single client name or an array of client names to query for their configurations. All client configurations will be returned if `clientNames` is not given.
+1. `clientNames` ( _String_ | _Array_ ): A single client name or an array of client names to query for their configurations. All client configurations will be returned if `clientNames` is not given.
 
 **Returns:**  
 
