@@ -162,6 +162,7 @@ bsServer.list();
         }
     }
 }
+*/
 
 // list the client configurations by clientName
 bsServer.list('node1');
