@@ -56,6 +56,12 @@ bsServer.on('ready', function () {
 
     bsServer.configure('lwm2m-client-test', { 
         serverURI: 'coap://leshan.eclipse.org:5683'
+        lifetime: 600
+    }, function (err, data) {
+        if (err)
+            console.log(err);
+        else 
+            console.log(data + ' configure successfully');
     });
 });
 
@@ -178,7 +184,14 @@ bsServer.list();
 **Examples:** 
 
 ```js
-bsServer.configure('node1', { serverURI: '' }, function (err, data) {
+var config = {
+    serverURI: 'coap://192.168.1.110:5683',
+    lifetime: 600,
+    defaultMinPeriod: 10,
+    defaultMaxPeriod: 300
+};
+
+bsServer.configure('node1', config, function (err, data) {
     console.log(data + ' add a new config');
 });
 ```
