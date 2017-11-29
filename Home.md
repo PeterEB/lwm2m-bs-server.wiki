@@ -54,7 +54,7 @@ var bsServer = require('lwm2m-bs-server');
 bsServer.on('ready', function () {
 	console.log('Bootstrap server is ready.');
 
-    bsServer.configure('lwm2m-client-test', { 
+    bsServer.configure('node1', { 
         serverURI: 'coap://leshan.eclipse.org:5683',
         lifetime: 600
     }, function (err, data) {
@@ -141,7 +141,42 @@ list client configurations on bsServer.
 **Examples:** 
 
 ```js
+// list all of client configurations.
 bsServer.list();
+/*
+{
+    'node1': {
+        '0': {
+            serverURI: 'coap://leshan.eclipse.org:5683',
+            lifetime: 600
+        },
+        '1':{
+            serverURI: 'coap://192.168.1.109:5683',
+            lifetime: 240
+        }
+    },
+    'node2': {
+        '0': {
+            serverURI: 'coap://192.168.1.108:5683',
+            lifetime: 180
+        }
+    }
+}
+
+// list the client configurations by clientName
+bsServer.list('node1');
+/*
+{
+    '0': {
+        serverURI: 'coap://leshan.eclipse.org:5683',
+        lifetime: 600
+    },
+    '1':{
+        serverURI: 'coap://192.168.1.109:5683',
+        lifetime: 240
+    }
+}
+*/
 ```
 
 <a name="API_configure"></a>
@@ -153,7 +188,7 @@ bsServer.list();
 **Arguments:**  
 
 1. `clientName` (_String_): Client name.
-2. `config` (_Object_): Information about a cliect config.
+2. `config` (_Object_): Information about a cliect configurations.
 
 | Property              | Type    | Description                                             |
 |-----------------------|---------|---------------------------------------------------------|
@@ -208,7 +243,7 @@ bsServer.configure('node1', config, function (err, data) {
 **Arguments:**  
 
 1. `clientName` (_String_): Client name.
-2. `configId` (_Number_): `configId` is the config id when finding for a config in Client configs.
+2. `configId` (_Number_): `configId` is the config id when finding for a config in Client configurations.
 3. `callback` (_Function_): `function (err) { }`. Get called after stopping procedure is done.  
 
 **Returns:**  
@@ -218,12 +253,12 @@ bsServer.configure('node1', config, function (err, data) {
 **Examples:** 
 
 ```js
-// remove all of client configs
+// remove all of client configurations
 bsServer.remove(function (err, data) {
     console.log('remove all of client configs');
 });
 
-// remove the client configs by clientName
+// remove the client configurations by clientName
 bsServer.remove('node1', function (err, data) {
     console.log('remove all configs of node1');
 });
