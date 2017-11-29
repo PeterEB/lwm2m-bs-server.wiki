@@ -132,7 +132,7 @@ list client configurations on bsServer.
 
 **Arguments:**  
 
-1. `clientNames` (_Array_): 
+1. `clientNames` ( _String_ | _Array_): A single client name or an array of client names to query for their configurations. All client configurations will be returned if `clientNames` is not given.
 
 **Returns:**  
 
@@ -141,7 +141,7 @@ list client configurations on bsServer.
 **Examples:** 
 
 ```js
-// list all of client configurations.
+// list all client configurations.
 bsServer.list();
 /*
 {
@@ -252,7 +252,7 @@ bsServer.configure('node1', config, function (err, data) {
 **Examples:** 
 
 ```js
-// remove all of client configurations
+// remove all client configurations
 bsServer.remove(function (err, data) {
     console.log('remove all of client configs');
 });
