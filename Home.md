@@ -146,7 +146,7 @@ bsServer.list();
 
 **Arguments:**  
 
-1. `clientName` (_String_):
+1. `clientName` (_String_): Client name.
 2. `config` (_Object_):
 3. `callback` (_Function_): `function (err) { }`. Get called after stopping procedure is done.  
 
@@ -170,8 +170,8 @@ bsServer.configure('node1', { serverURI: '' }, function (err, data) {
 
 **Arguments:**  
 
-1. `clientName` (_String_):
-2. `configId` (_Number_):
+1. `clientName` (_String_): Client name.
+2. `configId` (_Number_): `configId` is the config id when finding for a config in Client configs.
 3. `callback` (_Function_): `function (err) { }`. Get called after stopping procedure is done.  
 
 **Returns:**  
@@ -181,8 +181,19 @@ bsServer.configure('node1', { serverURI: '' }, function (err, data) {
 **Examples:** 
 
 ```js
+// remove all of client configs
+bsServer.remove(function (err, data) {
+    console.log('remove all of client configs');
+});
+
+// remove the client configs by clientName
 bsServer.remove('node1', function (err, data) {
     console.log('remove all configs of node1');
+});
+
+// remove the config by clientName
+bsServer.remove('node2', 1, function (err, data) {
+    console.log('remove node2 config 1');
 });
 ```
 <a name="EVT_bootstrapped"></a>
