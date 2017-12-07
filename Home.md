@@ -183,7 +183,7 @@ bsServer.list('node1');
 <br />
 ********************************************
 ### bsServer.configure(clientName, configs[, callback])
-
+Add LwM2M Client Bootstrap configuration. When the LwM2M Client bootstrap, bsServer will configures the LwM2M Client with Bootstrap configuration.
 
 **Arguments:**  
 
