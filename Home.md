@@ -183,13 +183,13 @@ bsServer.list('node1');
 <a name="API_configure"></a>
 <br />
 ********************************************
-### bsServer.configure(clientName, config[, callback])
+### bsServer.configure(clientName, configs[, callback])
 
 
 **Arguments:**  
 
 1. `clientName` (_String_): Client name.
-2. `config` (_Object_): Information about a cliect configurations.
+2. `configs` (_Object_ | _Array_): Information about a cliect configurations.
 
 | Property              | Type    | Description                                             |
 |-----------------------|---------|---------------------------------------------------------|
