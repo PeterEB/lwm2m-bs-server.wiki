@@ -78,6 +78,8 @@ bsServer.start(function (err) {
 Exposed by `require('lwm2m-bs-server')`
 
 * This class brings you a LWM2M Bootstrap Server. This document uses `bsServer` to denote the instance of this class. 
+* Bootstrap Server default port is `5783`.
+* Server configuration is read from file `config.js` in the `lib` folder of this module. 
 
 <a name="API_start"></a>
 <br />
