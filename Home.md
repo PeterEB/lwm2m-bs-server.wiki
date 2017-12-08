@@ -71,7 +71,7 @@ bsServer.start(function (err) {
 });
 ```
 
-<a name="bsServerClass"></a>
+<a name="BsServerClass"></a>
 <br />
 ********************************************
 ## 5. Bootstrap Server Class 
